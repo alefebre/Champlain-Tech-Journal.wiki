@@ -1,7 +1,5 @@
 # Ari's Tech Journal
 
-***
-
 ## Glossary
 
 
