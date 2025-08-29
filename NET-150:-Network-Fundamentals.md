@@ -2,12 +2,10 @@
 * 
 
 ***
-
 ## Notes: 
 * 
 
 ***
-
 ## Lab Summaries:
 * 
 
