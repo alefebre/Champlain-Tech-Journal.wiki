@@ -1,1 +1,2 @@
-# NET 150: Network Fundementals
+# NET 150: Network Fundamentals
+
