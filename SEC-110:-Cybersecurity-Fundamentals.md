@@ -1,1 +1,4 @@
-# SEC 110: Cybersecurity Fundamentals
+## Glossary:
+* 
+
+***
