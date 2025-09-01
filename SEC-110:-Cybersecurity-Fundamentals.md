@@ -8,7 +8,14 @@
         * Multiple Layers of security in case the first ones fail.
     * Keep it simple
         * Minimize complexity where it isn't needed.
-* 
+
+* Threats:
+    * Intentional, Unintentional, Acts of Nature, Environmental
+* Attackers:
+    * Theft, Disclosure, Disruption, Destruction, Subversion
+* Vulnerabilities
+    * Weaknesses or Flaws
+
 
 ***
 
