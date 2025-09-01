@@ -13,14 +13,19 @@
     * Keep it simple
         * Minimize complexity where it isn't needed.
 
-* Threats:
+* Threats
     * Intentional, Unintentional, Acts of Nature, Environmental
     * Anything that could exploit a vulnerability and obtain, damage, or destroy an asset.
     * Threats REQUIRE vulnerabilities.
     * Not all threats have malicious intent.
-* Attackers:
+    * Could be: Natural events, environmental events, unintentional events, human error, intentional/malicious acts.
+* Attackers
     * Theft, Disclosure, Disruption, Destruction, Subversion
     * Any kind of malicious activity that attempts to collect, disrupt, deny, degrade, or destroy information system resources or the information itself.
+    * Could be: Motivated by theft, disclosure, disruption, destruction, subversion, or just curiosity. From inside or outside an organization.
 * Vulnerabilities
     * Weaknesses or Flaws
-* 
+    * Could be: Human, physical, network, hardware, software.
+* Vulnerability
+    * A weakness in an information system, system security procedures, internal controls, or implementation that could be exploited or triggered by a threat source.
+* Systems are only as secure as their weakest link.
