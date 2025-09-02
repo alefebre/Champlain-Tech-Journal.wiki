@@ -12,5 +12,5 @@
         * ping: Tests network connectivity to other systems in the Local Network.
         * tracert: Outputs the route (path) and transit delays of packets across an IP network. Useful tool for diagnosis in a network.
         * nslookup: Outputs the Domain Name System (DNS) to obtain domain name or IP address mapping.
-
+* 
 
