@@ -1,11 +1,12 @@
 ## Glossary:
+* 
 
 ***
 
 ## Notes:
 * 6 Cybersecurity "Concepts"
     * CIA: Confidentiality, Integrity, and Availability triad
-        * Ensure: Only those that should have access to data do, the data has not been changed, and data is accessible when needed.
+        * Ensure: Only those who should have access to data do, the data has not been changed, and the data is accessible when needed.
     * Think like an Adversary
         * Consider and anticipate the potential actions of a malicious force.
     * Defense in Depth
@@ -22,7 +23,7 @@
 * Attackers
     * Theft, Disclosure, Disruption, Destruction, Subversion
     * Any kind of malicious activity that attempts to collect, disrupt, deny, degrade, or destroy information system resources or the information itself.
-    * Could be: Motivated by theft, disclosure, disruption, destruction, subversion, or just curiosity. From inside or outside an organization.
+    * Could be: Motivated by theft, disclosure, disruption, destruction, subversion, or just curiosity, from inside or outside an organization.
 * Vulnerabilities
     * Weaknesses or Flaws
     * Could be: Human, physical, network, hardware, software.
