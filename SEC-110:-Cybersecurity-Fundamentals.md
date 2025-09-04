@@ -27,6 +27,5 @@
 * Vulnerabilities
     * Weaknesses or Flaws
     * Could be: Human, physical, network, hardware, software.
-* Vulnerability
     * A weakness in an information system, system security procedures, internal controls, or implementation that could be exploited or triggered by a threat source.
 * Systems are only as secure as their weakest link.
