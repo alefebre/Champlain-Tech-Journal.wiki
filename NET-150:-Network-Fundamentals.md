@@ -3,7 +3,7 @@
 
 ***
 ## Notes: 
-* 
+* Ginter should put better instructions for his labs and make sure the labs work. Ginter needs to do better next time. Bag Ginter.
 
 ***
 ## Lab Summaries:
