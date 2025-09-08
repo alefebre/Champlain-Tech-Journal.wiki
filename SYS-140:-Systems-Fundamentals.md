@@ -3,6 +3,12 @@
 
 ***
 
+## Notes:
+* CPU controls commands
+* 
+
+***
+
 ## Lab Summaries
 
 * Lab 1: Data Types
