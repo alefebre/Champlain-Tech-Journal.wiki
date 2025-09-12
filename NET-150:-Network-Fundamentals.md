@@ -18,3 +18,8 @@
     * Wireshark tip: Using the display filter is really helpful. Use it.
     * Helpful commands:
         * getmac /v: gives a list of MAC addresses related to your device. More concise and legible than doing ipconfig /all.
+* **Lab3-1: ARP Observation:** We explored how ARP is exchanged between hosts on a LAN, and the flow between ARP.
+    * Wireshark display filters:
+        * arp: filters by ARP only
+        * ip.addr: == [IPv4 address]: filters by only exchanges with that IPv4 address.
+        * ip.addr: != [IPv4 address]: filters by exchanges excluding that IPv4 address.
