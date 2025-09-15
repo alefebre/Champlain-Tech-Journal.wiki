@@ -29,3 +29,9 @@
     * Could be: Human, physical, network, hardware, software.
     * A weakness in an information system, system security procedures, internal controls, or implementation that could be exploited or triggered by a threat source.
 * Systems are only as secure as their weakest link.
+
+***
+
+## Interesting Websites:
+* [OSINT (Open Source Intelligence) Framework](https://osintframework.com/): Website for 
+* 
