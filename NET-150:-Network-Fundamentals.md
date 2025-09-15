@@ -23,3 +23,4 @@
         * arp: filters by ARP only
         * ip.addr: == [IPv4 address]: filters by only exchanges with that IPv4 address.
         * ip.addr: != [IPv4 address]: filters by exchanges excluding that IPv4 address.
+* **Lab3-2: Exploring Broadcast Domains:** We explored exchanging information, especially MAC addresses, between devices on a LAN. Very similar lab to 3-1.
