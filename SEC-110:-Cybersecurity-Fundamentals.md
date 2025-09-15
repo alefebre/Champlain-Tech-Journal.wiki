@@ -33,7 +33,7 @@
 ***
 
 ## Interesting Websites:
-* [OSINT Framework](https://osintframework.com/): (Open Source Intelligence) For information on public, open-source places that could be used for causing potential harm.
-* [Have I been pwned](https://haveibeenpwned.com/): Check if your email has been in a data breach.
-* [Have I been pwned (password)](https://haveibeenpwned.com/Passwords): Check if your password as been in a date breach.
-* [Password Security](https://www.security.org/how-secure-is-my-password/): Check the security of your password.
+* [OSINT Framework](https://osintframework.com/):    (Open Source Intelligence) For information on public, open-source places that could be used for causing potential harm.
+* [Have I been pwned](https://haveibeenpwned.com/):    Check if your email has been in a data breach.
+* [Have I been pwned (password)](https://haveibeenpwned.com/Passwords):    Check if your password as been in a date breach.
+* [Password Security](https://www.security.org/how-secure-is-my-password/):    Check the security of your password.
