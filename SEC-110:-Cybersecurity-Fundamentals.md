@@ -29,6 +29,22 @@
     * Could be: Human, physical, network, hardware, software.
     * A weakness in an information system, system security procedures, internal controls, or implementation that could be exploited or triggered by a threat source.
 * Systems are only as secure as their weakest link.
+* Sending a packet:
+    * Look up Recipient Address
+        * Domain Name System (DNS)
+        * Convert hostname to IP address
+    * Add headers to data
+        * Put bits to header with recipient/sender IP address
+    * Send packet to Network Interface Controller (NIC)
+    * Transmits onto network 
+        * Sent to local router (aka default gateway)
+    * Router sends packet to next router
+    * How does the router know where to send the packet next? 
+        * Routing table of IP networks
+    * Ends at local router of recipient
+    * Router and switches send to recipient 
+        * Uses Host part of IP address and Mac Address
+
 
 ***
 
