@@ -20,15 +20,19 @@
     * Threats REQUIRE vulnerabilities.
     * Not all threats have malicious intent.
     * Could be: Natural events, environmental events, unintentional events, human error, intentional/malicious acts.
+
 * Attackers
     * Theft, Disclosure, Disruption, Destruction, Subversion
     * Any kind of malicious activity that attempts to collect, disrupt, deny, degrade, or destroy information system resources or the information itself.
     * Could be: Motivated by theft, disclosure, disruption, destruction, subversion, or just curiosity, from inside or outside an organization.
+
 * Vulnerabilities
     * Weaknesses or Flaws
     * Could be: Human, physical, network, hardware, software.
     * A weakness in an information system, system security procedures, internal controls, or implementation that could be exploited or triggered by a threat source.
+
 * Systems are only as secure as their weakest link.
+
 * Sending a packet:
     * Look up Recipient Address
         * Domain Name System (DNS)
@@ -45,6 +49,44 @@
     * Router and switches send to recipient 
         * Uses Host part of IP address and Mac Address
 
+* There are 3 components to a computer's network address:
+    1. Network ID
+        * Zip code
+        * Beginning of address
+        * Anywhere from 8 to 30 bits
+    2. Host ID (Node ID)
+        * Street address
+        * Whatever is left over from NET ID
+    3. MAC Address
+        * Unique to every network adapter
+        * Like a street address
+    * Subnet Mask:
+        * Defines how many bits are in the NET ID
+    * e.g.:
+        * Binary IP address:
+            * 10000001101010100001001011011100
+        * Translated to dotted decimal:
+            * 129.170.18.220
+        * Subnet Mask is /24
+            * First 24 bits are network ID
+        * NET ID: 129.170.18
+        * Host ID: 220
+
+* OSI Model Layers
+    1. Physical Layer
+        * Wires and signals: carries data
+    2. Data Link Layer
+        * Getting data across the wires: MAC addresses
+    3. Network Layer
+        * Finding the best route: IP addresses and routers
+    4. Transport Layer
+        * Keeping data in order: TCP and UDP
+    5. Session Layer
+        * Managing connections: keeping you connected
+    6. Presentation Layer
+        * Translation Data: convert data into a format your device understands
+    7. Application Layer
+        * What you see and use
 
 ***
 
