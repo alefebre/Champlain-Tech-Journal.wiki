@@ -122,6 +122,15 @@
         * Any message encrypted using the private key can only be decrypted by the matching public key. 
 
 * Hash Functions
+    * Algorithm that computes a fixed-bit-length string from a block of data and is used to test the integrity of a file.
+    * "Message": the data
+    * "Message digest" or "hash": the fixed-bit string output
+    *Popular hashing algorithms:
+        * MD5: Creates a 128-bit message digest
+        * SHA-1" Creates a 160-bit message digest
+        * SHA-2: 256 and 512-bit message digests
+
+* Digital Signatures: Ensure users cannot deny the sending of a message that they originated.
 
 ***
 
