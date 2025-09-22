@@ -13,6 +13,10 @@
         * Multiple Layers of security in case the first ones fail.
     * Keep it simple
         * Minimize complexity where it isn't needed.
+    * Authentication
+        * Verifying that users are who they claim to be.
+    * Non-repudiation
+        * "Ensure that user performed activity by proof that they cannot deny."
 
 * Threats
     * Intentional, Unintentional, Acts of Nature, Environmental
@@ -87,6 +91,37 @@
         * Translation Data: convert data into a format your device understands
     7. Application Layer
         * What you see and use
+
+* Multi-factor Authentication
+    * Usually uses 2 out of 3.
+    * What you know: Username, password, pin, security question, etc.
+    * Physical: Key card, USB, smartphone, email address, etc.
+    * Biometric: Fingerprint, facial recognition, voice recognition, retina scan, etc.
+
+* Encryption
+    * 2 Basic Methods:
+        * Symmetric: One session key.
+        * Asymmetric: Two session keys.
+    * Data at rest is encrypted.
+        * Can be whole disk, volume, or file encryption.
+        * Usually using symmetric encryption.
+        * AES (Advanced Encryption Standard)
+    * Data in transit is encrypted.
+        * Usually uses asymmetric encryption,
+        * SSL (Secure Sockets Layer)
+        * TLS (Transport Layer Security)
+        * SSH (Secure Shell)
+    * Ciphers
+        * Atbash Cipher: reverse the alphabet.
+        * Caesar Cipher: Rotate the alphabet X many times.
+    * Asymmetric Encryption
+        * Uses key pairs:
+            * Public key: a key available to anyone.
+            * Private key: a key that only the owner knows.
+        * Any message encrypted using the public key can only be decrypted by the matching private key.
+        * Any message encrypted using the private key can only be decrypted by the matching public key. 
+
+* Hash Functions
 
 ***
 
