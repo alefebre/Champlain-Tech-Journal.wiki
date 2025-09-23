@@ -23,6 +23,7 @@
         * arp: filters by ARP only
         * ip.addr: == [IPv4 address]: filters by only exchanges with that IPv4 address.
         * ip.addr: != [IPv4 address]: filters by exchanges excluding that IPv4 address.
-* **Lab3-2: Exploring Broadcast Domains:** We explored exchanging information, especially MAC addresses, between devices on a LAN. Very similar lab to 3-1.
+* **Lab3-2: Exploring Broadcast Domains:** We explored exchanging information, especially MAC addresses, between devices on a LAN. Very similar to lab 3-1.
 * **Lab 4-1: Observing ARP in Packet Tracer:** We experimented with Cisco's Packet Tracer in order to become more familiar with the software.
     * Helpful command: "enable" in the switch CLI to enter admin mode.
+* **Lab 4-2: Simple Routing Lab:** We observed packets crossing a router and the Layer 2 header changes resulting from that. We also examined default gateways in Cisco.
