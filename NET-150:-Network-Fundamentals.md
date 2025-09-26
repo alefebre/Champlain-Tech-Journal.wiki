@@ -28,3 +28,5 @@
     * Helpful command:
         * `enable`: in the switch CLI to enter admin mode.
 * **Lab 4-2: Simple Routing Lab:** We observed packets crossing a router and the Layer 2 header changes resulting from that. We also examined default gateways in Cisco.
+* **Lab 4-3: Simple 2-Network Packet Tracer Lab:** We observed and experimented with the role of a router in a network using Cisco's Packet Tracer. We used simulation mode to look at the exchange of packets for a web server.
+    * Save router configs in cisco: `Config > Settings > Find NVRAM > Click Save`
