@@ -79,20 +79,20 @@
 * OSI Model:
     * A conceptual framework to standardize how network systems communicate.
     * Layers: 
-        1. Physical Layer
-            * Wires and signals: carries data
-        2. Data Link Layer
-            * Getting data across the wires: MAC addresses
-        3. Network Layer
-            * Finding the best route: IP addresses and routers
-        4. Transport Layer
-                * Keeping data in order: TCP and UDP
-        5. Session Layer
-            * Managing connections: keeping you connected
-        6. Presentation Layer
-            * Translation Data: convert data into a format your device understands
-        7. Application Layer
-            * What you see and use
+    1. Physical Layer
+        * Wires and signals: carries data
+    2. Data Link Layer
+        * Getting data across the wires: MAC addresses
+    3. Network Layer
+        * Finding the best route: IP addresses and routers
+    4. Transport Layer
+        * Keeping data in order: TCP and UDP
+    5. Session Layer
+        * Managing connections: keeping you connected
+    6. Presentation Layer
+        * Translation Data: convert data into a format your device understands
+    7. Application Layer
+        * What you see and use
 
 * Multi-factor Authentication
     * Usually uses 2 out of 3.
