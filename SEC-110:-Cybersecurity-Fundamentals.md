@@ -95,12 +95,14 @@
         * What you see and use
 
 * Multi-factor Authentication
-    * Usually uses 2 out of 3.
-    * What you know: Username, password, pin, security question, etc.
-    * Physical: Key card, USB, smartphone, email address, etc.
-    * Biometric: Fingerprint, facial recognition, voice recognition, retina scan, etc.
+    * A security method where you require users to provide multiple forms of ID to verify their identity.
+    * Usually uses 2 out of 3: 
+        * What you know: Username, password, pin, security question, etc.
+        * Physical: Key card, USB, smartphone, email address, etc.
+        * Biometric: Fingerprint, facial recognition, voice recognition, retina scan, etc.
 
 * Encryption
+    * Converting information or data into code to protect it.
     * 2 Basic Methods:
         * Symmetric: One session key.
         * Asymmetric: Two session keys.
