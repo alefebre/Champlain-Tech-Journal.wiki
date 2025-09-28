@@ -114,6 +114,7 @@
         * TLS (Transport Layer Security)
         * SSH (Secure Shell)
     * Ciphers
+        * Algorithms that transform plaintext into unreadable ciphertext using encryption, and reverse it with decryption.
         * Atbash Cipher: reverse the alphabet.
         * Caesar Cipher: Rotate the alphabet X many times.
     * Asymmetric Encryption
