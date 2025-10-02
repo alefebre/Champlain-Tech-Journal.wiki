@@ -134,6 +134,18 @@
         * MD5: Creates a 128-bit message digest
         * SHA-1" Creates a 160-bit message digest
         * SHA-2: 256 and 512-bit message digests
+    * Salting: Adding a string of random characters to a password before it is hashed and stored to create an extra layer of randomness.
+    * Rainbow Tables: Password-cracking tools that use a table with precomputed hash values to crack the password hashes in a database. Salting helps prevent this by ensuring that the same password used by two users will not return the same value because of the random salt value.
+
+* Steganography: The practice of concealing information within another message or physical object to avoid detection. "Hiding in Plain sight."
+    * Examples:
+        * Invisible Ink
+        * Embedding a picture
+        * Masking an audio file
+        * Inserting data into a video frame
+        * Hiding text in whitespaces
+        * Metadata
+
 
 * Digital Signatures: Ensure users cannot deny the sending of a message that they originated.
 
