@@ -39,3 +39,4 @@
 * **Lab 4-3: Simple 2-Network Packet Tracer Lab:** We observed and experimented with the role of a router in a network using Cisco's Packet Tracer. We used simulation mode to look at the exchange of packets for a web server.
     * Save router configs in cisco: `Config > Settings > Find NVRAM > Click Save`
 * **Lab 5-1: Routing Lab:** We messed around with configuring networks and looked at how to examine packet transferring using sniffers. We observed layer 2 header changes as packets cross routers, and we experimented with default gateways.
+* **Lab 6-2: Classful Subnetting:** This lab was somewhat of a culmination of everything we learned about Cisco Packet Tracer so far, as well as introducing RIP (Routing Information Protocol) to connect routers through serial connections. I learned a little bit more about CIDR and how you can use it to partition off different subnets. I actually had fun figuring out this lab.
