@@ -6,7 +6,20 @@
 ## Notes:
 * CPU controls commands
     * Receives task, decodes task, then executes the task
-* 
+### Chapter 7 Reading:
+* Hard Drives (HDD): Components used for long-term, non-volatile storage of data. Data is stored magnetically on spinning platters by a mechanical read/write head.
+* Solid-State Drives (SSD): A Storage device that uses flash memory for faster speeds, better durability, and lower power usage than Hard Drives.
+* Solid-State Hybrid Drive (SSHD): A hybrid storage device that combines an HDD with a NAND flash memory cache.
+* Integrated Drive Electronics (IDE): aka Parallel Advanced Technology Attachment (PATA). An older interface standard for connecting storage devices to a computer's motherboard.
+* Serial Advanced Technology Attachment (SATA): Standard interface for connecting storage devices.
+* External SATA (eSATA): Extension of the SATA standard that allows SATA drives to be connected to other external devices.
+* Installing and configuring devices with RAID: Connect the drives, then enter your system's BIOS/UEFI to enable RAID mode and set up the RAID array.
+* Fixing Storage device problems:
+    * Make sure cables are plugged in completely
+    * Try different USB ports.
+    * Restart the Computer.
+    * Test the storage device with a different device.
+* Keeping a Drive healthy: Make sure the device doesn’t overheat or get shocked, do regular software updates and drive health checks, and always keep enough free disk space. For HDDs, regularly defragment the drive and perform backups. Always use surge protectors.
 
 ***
 
