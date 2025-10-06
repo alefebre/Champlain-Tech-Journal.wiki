@@ -24,6 +24,25 @@
 * Cloud Computing: On-demand computing services like servers, storage, databases, networking, and software on the internet, so users can pay for what they use and scale their resources.
 * Virtualization: Creating a simulated version of a computing resource from a single physical hardware system.
 
+* System Utilities: Applications that allow users to do maintenance on their computer.
+    * Search: Searching for files on the user’s computer.
+    * File manager: Viewing and editing files.
+    * Image Viewer: Viewing, printing, and modifying images.
+    * Uninstaller: Removing downloaded apps.
+    * Disk Cleanup: Cleaning up the disk to help performance.
+    * Disk Defragmenter: Defragging the disk.
+    * Backup and restore: making backups on external storage devices.
+    * Firewall: monitors network traffic.
+
+* CMC - Computer management console: Console that allows users to access several tools for computer management and administration. E.g., task scheduling, event scheduling, user management, etc.
+
+* Windows Boot Process: 
+    * Preboot: BIOS looks for an operating system
+    * Windows Boot Manager (bootmgr.exe): executes winload.exe and loads Windows.
+    * Windows Operating System Loader (winload.exe): loads drivers
+    * Windows OS kernel (ntoskrnl.exe): Finishes operations and shows the login screen.
+
+* Task Manager: lots of tools and information about applications. Can view and kill apps, see the usage of your CPU, GPU, RAM, etc., and more.
 
 
 
