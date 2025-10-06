@@ -191,7 +191,7 @@
     * AI-Powered Threat Detection: As machine learning and AI progress, real-time anomaly detection, malware analysis, and more become an increasing need against modern threats using the same technologies. 
     * Zero Trust Architecture: Already commonplace, by never trusting a user/person without verification and authenticity, more bad actors are stopped than standard users affected.  
     * Securing Remote Workforces: As working from home is now firmly established, VPN technology, endpoint protection, and home network security become a necessity.
-    * SYSTEM SECURITY IS ONLY AS SECURE AS ITS WEAKEST LINK
+    * **SYSTEM SECURITY IS ONLY AS SECURE AS ITS WEAKEST LINK**
 
 ***
 
