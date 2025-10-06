@@ -1,8 +1,3 @@
-## Glossary:
-* 
-
-***
-
 ## Notes:
 * CPU controls commands
     * Receives task, decodes task, then executes the task
