@@ -6,7 +6,7 @@
 ## Notes:
 * CPU controls commands
     * Receives task, decodes task, then executes the task
-### Chapter 7 Reading:
+
 * Hard Drives (HDD): Components used for long-term, non-volatile storage of data. Data is stored magnetically on spinning platters by a mechanical read/write head.
 * Solid-State Drives (SSD): A Storage device that uses flash memory for faster speeds, better durability, and lower power usage than Hard Drives.
 * Solid-State Hybrid Drive (SSHD): A hybrid storage device that combines an HDD with a NAND flash memory cache.
@@ -21,7 +21,6 @@
     * Test the storage device with a different device.
 * Keeping a Drive healthy: Make sure the device doesn’t overheat or get shocked, do regular software updates and drive health checks, and always keep enough free disk space. For HDDs, regularly defragment the drive and perform backups. Always use surge protectors.
 
-### Chapter 12 Reading:
 * Dial-up Networking: Uses a modem and a telephone line to connect a computer to the Internet Service Provider (ISP) by dialing a specific number, converting digital data to analog signals for the phone line, and back to digital data at the ISP's end.
 * Satellite Networking: Uses satellites to send and receive data.
 * Cable Networking: Uses physical cables to connect network devices, creating a physical system for data transfer.
@@ -29,6 +28,8 @@
 * Wi-Fi Networking: enables devices to connect to the internet wirelessly using a router that translates data into radio signals.
 * Cloud Computing: On-demand computing services like servers, storage, databases, networking, and software on the internet, so users can pay for what they use and scale their resources.
 * Virtualization: Creating a simulated version of a computing resource from a single physical hardware system.
+
+
 
 
 ***
