@@ -16,7 +16,7 @@
     * Authentication
         * Verifying that users are who they claim to be.
     * Non-repudiation
-        * "Ensure that user performed activity by proof that they cannot deny."
+        * "Ensure that the user performed the activity by proof that they cannot deny."
 
 * Threats
     * Intentional, Unintentional, Acts of Nature, Environmental
@@ -34,6 +34,16 @@
     * Weaknesses or Flaws
     * Could be: Human, physical, network, hardware, software.
     * A weakness in an information system, system security procedures, internal controls, or implementation that could be exploited or triggered by a threat source.
+
+* Types of Attacks:
+    * Insider Threats
+    * Social engineering
+    * Malware
+    * Man-in-the-Middle
+    * Denial of Service
+    * Ransomware
+    * Password Attacks
+    * Botnet
 
 * Systems are only as secure as their weakest link.
 
@@ -80,7 +90,7 @@
     * A conceptual framework to standardize how network systems communicate.
     * Layers: 
     1. Physical Layer
-        * Wires and signals: carries data
+        * Wires and signals: carry data
     2. Data Link Layer
         * Getting data across the wires: MAC addresses
     3. Network Layer
@@ -148,6 +158,40 @@
 
 
 * Digital Signatures: Ensure users cannot deny the sending of a message that they originated.
+
+* System Security:
+    * Measures put in place to protect systems, networks, and data from unauthorized access, damage, or theft.
+    * Access Control: Controlling who can get in and what they can do. Passwords, Pings, Keycards, Biometrics, Security Questions.
+        * Principle of Least Privilege: Users should only have access to what they need, NOTHING MORE.
+        * DAC - Discretionary Access Control: The Owner decides who can access resources.
+        * MAC - Mandatory Access Control: Access based on security labels/classifications.
+        * RBAC - Role-Based Access Control: Access based on job role.
+        * ABAC - Attribute-Based Access Control: Access based on attributes (location, role, time).
+        * Time-Based Access: Restricting access during certain hours of the day.
+        * Geofencing: Allowing access only when a user is in a specific location.
+    * Security Types:
+        * Perimeter: Physical barriers that protect outer access. e.g., fences, locked doors, security guards.
+        * Environmental: Protects systems from natural or physical damage. e.g., fire alarms, cooling systems, backup power.
+        * System Boundary: Protecting internal systems from malicious damage. e.g., firewalls filter transmitted packets.
+    * Physical Security Monitoring:
+        * Access Control: Keycards, biometrics, PINs
+        * Surveillance: CCTV, security guards, alarms
+            * SIEM - Security Information and Event Management: Collects, aggregates, and analyzes event data from multiple sources. Uses AI to baseline event data for analysis. Data gathered can be used by SOAR for a more effective response.
+            * SOAR - Security Orchestration, Automation, and Response: Analyzes and prioritizes event data to launch automated responses. Builds on event data to speed up the process of incident response. Uses SIEM data for an automated response.
+            * XDR - Extended Detection and Response: Collects and analyzes event data from multiple endpoint sources across the IT ecosystem. Correlates all data for analysis and selection of a response. Handles all steps of the process, from data collection and analysis to event response.
+        * Perimeter defense: Fences, locks, security doors.
+    * Integrity Monitoring:
+        * Monitor system files and configurations, logs, installed software, and user permissions.
+        * Use digital fingerprints.
+    * IOT - Internet of Things: Using internet-connected devices to monitor or access physical environments. 
+        * Devices: Badge readers, motion detectors, and smart locks.
+        * Cameras and sensors: detect unauthorized access and environmental changes (fire, water leaks, etc.)
+        * Can act as a form of MFA.
+        * IoT risks include data privacy breaches, DoS attacks, and hijacking due to their nature as interconnected devices that may lack strong security measures and are difficult to monitor.
+    * AI-Powered Threat Detection: As machine learning and AI progress, real-time anomaly detection, malware analysis, and more become an increasing need against modern threats using the same technologies. 
+    * Zero Trust Architecture: Already commonplace, by never trusting a user/person without verification and authenticity, more bad actors are stopped than standard users affected.  
+    * Securing Remote Workforces: As working from home is now firmly established, VPN technology, endpoint protection, and home network security become a necessity.
+    * SYSTEM SECURITY IS ONLY AS SECURE AS ITS WEAKEST LINK
 
 ***
 
