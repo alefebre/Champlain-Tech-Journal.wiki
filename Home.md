@@ -1,2 +1,1 @@
-[Welcome to the Champlain-Tech-Journal wiki!
-](https://github.com/alefebre/Champlain-Tech-Journal.wiki.git)
+https://github.com/alefebre/Champlain-Tech-Journal/wiki/Ari's-Tech-Journal
