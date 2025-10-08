@@ -9,3 +9,9 @@
 
 ### Spring 2026
 * 
+
+
+
+
+
+![rubber duck](rubber-duck.jpg)
