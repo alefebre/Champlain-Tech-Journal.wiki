@@ -1,9 +1,4 @@
-[[<- back | https://github.com/alefebre/Champlain-Tech-Journal/wiki/Landing-Page]]
-
-## Glossary:
-* 
-
-***
+*[[<- back | https://github.com/alefebre/Champlain-Tech-Journal/wiki/Landing-Page]]*
 
 ## Notes:
 * 6 Cybersecurity "Concepts"
