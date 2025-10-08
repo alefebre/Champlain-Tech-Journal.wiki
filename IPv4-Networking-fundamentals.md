@@ -1,4 +1,4 @@
-[[<- back | https://github.com/alefebre/Champlain-Tech-Journal/wiki/ITS-192%3A-Range-Ops-Internship]]
+*[[<- back | https://github.com/alefebre/Champlain-Tech-Journal/wiki/ITS-192%3A-Range-Ops-Internship]]*
 
 **IPv4:**  
 Internet Protocol Version 4 is a 32-bit address assigned to every device on a network so that they can communicate on the Internet.
