@@ -3,3 +3,4 @@
 # Assignment Notes
 ***
 * **[[Windows VM Server Creation]]**
+* **[[Kali Linux VM Server Creation]]**
