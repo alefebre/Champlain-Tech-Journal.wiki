@@ -1,9 +1,5 @@
 *[[<- back | https://github.com/alefebre/Champlain-Tech-Journal/wiki/Landing-Page]]*
 
-## Glossary:
-* 
-
-***
 ## Notes: 
 * Ginter should put better instructions for his labs and make sure the labs work. Ginter needs to do better. **Bad Ginter.**
 * ARP: or Address Resolution Protocol, translates a known IP address into its corresponding MAC (Media Access Control) address to enable communication within a local network. When a device needs to send data to an IP address on the same network, it broadcasts an ARP request asking, "Who has this IP address?". The device with the matching IP address responds with an ARP reply containing its MAC address, which the requesting device then stores in its ARP cache and uses to send the data.
