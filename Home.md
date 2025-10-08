@@ -1,1 +1,1 @@
-https://github.com/alefebre/Champlain-Tech-Journal/wiki/Ari's-Tech-Journal
+[[Landing Page | https://github.com/alefebre/Champlain-Tech-Journal/wiki/Ari's-Tech-Journal]]
