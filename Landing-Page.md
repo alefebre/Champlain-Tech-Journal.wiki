@@ -9,9 +9,3 @@
 
 ### Spring 2026
 * 
-
-
-
-
-    
-![rubber duck](https://github.com/alefebre/Champlain-Tech-Journal/blob/main/rubber-duck.jpg)
