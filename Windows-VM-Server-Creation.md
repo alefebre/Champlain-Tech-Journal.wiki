@@ -1,6 +1,6 @@
 [[<- back | https://github.com/alefebre/Champlain-Tech-Journal/wiki/Landing-Page]]
 
-* Steps:
+### Steps:
 1. Downloaded the files
 2. Opened Proxmox, selected devops-nitrogen, and selected the 'local' storage.
 3. Uploaded the 2 files with the prefix 'al-' to tell them apart more easily.
