@@ -4,3 +4,4 @@
 ***
 * **[[Windows VM Server Creation]]**
 * **[[Kali Linux VM Server Creation]]**
+* **[[VM Template Creation]]**
