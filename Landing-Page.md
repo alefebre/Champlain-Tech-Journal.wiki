@@ -13,5 +13,5 @@
 
 
 
-
+    
 ![rubber duck](https://github.com/alefebre/Champlain-Tech-Journal/blob/main/rubber-duck.jpg)
