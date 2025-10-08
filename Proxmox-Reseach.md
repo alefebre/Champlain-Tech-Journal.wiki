@@ -9,11 +9,11 @@ Sources:
 * https://www.debian.org/intro/why_debian 
 * https://www.debian.org/intro/philosophy 
 * https://www.debian.org/intro/free 
-* https://forum.proxmox.com/threads/why-debian.71047/ 
+* [[https://forum.proxmox.com/threads/ | https://forum.proxmox.com/threads/why-debian.71047/]]
 * https://www.debian.org/partners/
 * https://www.debian.org/users/#com 
-* [[https://en.wikipedia.org/wiki/Debian# | https://en.wikipedia.org/wiki/Debian#:~:text=On%20December%202%2C%202015%2C%20Microsoft,Debian%20virtual%20machine%20within%20Windows]]
-* [[https://en.wikipedia.org/wiki/GLinux# | https://en.wikipedia.org/wiki/GLinux#:~:text=gLinux%20is%20a%20Debian%20Testing,Ubuntu%2Dbased%20distribution%2C%20Goobuntu]]
+* https://en.wikipedia.org/wiki/Debian
+* https://en.wikipedia.org/wiki/GLinux
 
 
 
