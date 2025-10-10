@@ -33,4 +33,7 @@ CIDR | Subnet mask | Wildcard mask | # of IP addresses | # of usable IP addresse
 /2 | 192.0.0.0 | 63.255.255.255 | 1,073,741,824 | 1,073,741,822
 /1 | 128.0.0.0 | 127.255.255.255 | 2,147,483,648 | 2,147,483,646
 /0 | 0.0.0.0 | 255.255.255.255 | 4,294,967,296 | 4,294,967,294
-\* - /31 is a special case detailed in [RFC 3021](https://tools.ietf.org/html/rfc3021) where networks with this type of subnet mask can assign two IP addresses as a point-to-point link.
+
+\* - /31 is a special case where networks with this type of subnet mask can assign two IP addresses as a point-to-point link.
+***
+[[Tool for Network IP Binary Conversion and Netmask Binary Conversion | https://docs.google.com/spreadsheets/d/1ZVt26xu6dloy3aRHL921ITEHbfgE2l3_An_YJeWnkfQ/edit?gid=0#gid=0]]
