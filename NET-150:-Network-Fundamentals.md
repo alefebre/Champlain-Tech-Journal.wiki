@@ -12,6 +12,7 @@
     6. Presentation
     7. Application
 * [[Subnet Sheet]]
+* [[Tool for Calculating subnets with address and CIDR | https://jodies.de/ipcalc]]
 ***
 ## Lab Summaries:
 * **Lab 1-1: Network Connectivity testing:** We used various commands in Command Prompt to explore IPv4 addresses and network connections.
