@@ -1,3 +1,5 @@
+*[[<- back | https://github.com/alefebre/Champlain-Tech-Journal/wiki/NET-150%3A-Network-Fundamentals]]*
+
 CIDR | Subnet mask | Wildcard mask | # of IP addresses | # of usable IP addresses
 -- | -- | -- | -- | --
 /32 | 255.255.255.255 | 0.0.0.0 | 1 | 1
