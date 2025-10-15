@@ -3,6 +3,7 @@
 ## Tools:
 * [[Subnet Sheet]]
 * [[Tool for Calculating subnets with address and CIDR | https://jodies.de/ipcalc]]
+* [[Tool for Network IP Binary Conversion and Netmask Binary Conversion | https://docs.google.com/spreadsheets/d/1ZVt26xu6dloy3aRHL921ITEHbfgE2l3_An_YJeWnkfQ/edit?gid=0#gid=0]]
 
 
 
