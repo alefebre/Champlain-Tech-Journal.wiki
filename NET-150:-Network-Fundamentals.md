@@ -20,8 +20,9 @@
     5. Session
     6. Presentation
     7. Application
-
-
+* Routers: Direct data packets between different networks by determining the most efficient path for them to travel and forwarding them to their destination.
+* Hub: Connects multiple devices to a local area network (LAN) by repeating and broadcasting incoming data to all connected devices.
+* Switch: Connects multiple wired devices, such as computers and servers, to form a local area network (LAN).
 
 
 
