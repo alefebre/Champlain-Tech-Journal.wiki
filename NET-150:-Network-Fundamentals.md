@@ -23,6 +23,7 @@
 * Routers: Direct data packets between different networks by determining the most efficient path for them to travel and forwarding them to their destination.
 * Hub: Connects multiple devices to a local area network (LAN) by repeating and broadcasting incoming data to all connected devices.
 * Switch: Connects multiple wired devices, such as computers and servers, to form a local area network (LAN).
+* When doing static routes in routers, the address is the subnet's network address, and the next-hop is the specific host, NOT THE ROUTER.
 
 
 
