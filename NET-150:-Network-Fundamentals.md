@@ -10,7 +10,7 @@
 
 
 ## Notes: 
-* Ginter should put better instructions for his labs and make sure the labs work. Ginter needs to do better. **Bad Ginter.**
+* Ginter should provide better instructions for his labs and make sure they work. Ginter needs to do better. **Bad Ginter.**
 * ARP: or Address Resolution Protocol, translates a known IP address into its corresponding MAC (Media Access Control) address to enable communication within a local network. When a device needs to send data to an IP address on the same network, it broadcasts an ARP request asking, "Who has this IP address?". The device with the matching IP address responds with an ARP reply containing its MAC address, which the requesting device then stores in its ARP cache and uses to send the data.
 * OSI Model Layers:
     1. Physical
@@ -23,7 +23,7 @@
 * Routers: Direct data packets between different networks by determining the most efficient path for them to travel and forwarding them to their destination.
 * Hub: Connects multiple devices to a local area network (LAN) by repeating and broadcasting incoming data to all connected devices.
 * Switch: Connects multiple wired devices, such as computers and servers, to form a local area network (LAN).
-* When doing static routes in routers, the address is the subnet's network address, and the next-hop is the specific host, NOT THE ROUTER.
+* When doing static routes in routers, the address is the subnet's network address, and the next-hop is THE ROUTER IT'S CONNECTED TO.
 
 
 
@@ -56,3 +56,5 @@
 * **Lab 6-2: Classful Subnetting:** This lab was somewhat of a culmination of everything we learned about Cisco Packet Tracer so far, as well as introducing RIP (Routing Information Protocol) to connect routers through serial connections. I learned a little bit more about CIDR and how you can use it to partition off different subnets. I actually had fun figuring out this lab.
 * **Lab 7-1: VLSM:** This lab felt like a step up from Lab 6-2. It took everything that lab did and added more independence to how you set everything up. I learned that you have to add a RIP to the router for every subnet connected to it. This means that one router had 3 RIPs and the other had 2. This was definitely the biggest struggle for me this lab, but I was able to overcome it with a little bit of guidance. I also learned how to use Google Sheets for deliverable 1 of this lab, so that's pretty cool.
 * **Lab 9-1: Packet Tracer: Static Routing:** We used static routes to set up communication between routers.
+* **Lab 9-2: Packet Tracer: Static Routing, Part 2:** We configured routes and subnets using static routes. Please kill me.
+    * WHEN USING STATIC ROUTES, THE ADDRESS IS THE SUBNET'S NETWORK ADDRESS AND THE NEXT-HOP IS THE ROUTER IT IS CONNECTED TO, WHETHER OR NOT THERE IS A SWITCH IN THE WAY.
