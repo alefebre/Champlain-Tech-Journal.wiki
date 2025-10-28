@@ -58,3 +58,9 @@
 * **Lab 9-1: Packet Tracer: Static Routing:** We used static routes to set up communication between routers.
 * **Lab 9-2: Packet Tracer: Static Routing, Part 2:** We configured routes and subnets using static routes. Please kill me.
     * WHEN USING STATIC ROUTES, THE ADDRESS IS THE SUBNET'S NETWORK ADDRESS AND THE NEXT-HOP IS THE ROUTER IT IS CONNECTED TO, WHETHER OR NOT THERE IS A SWITCH IN THE WAY.
+* **Lab 10-1: Packet Tracer: RIP Lab:** We set up RIPv2 on routers and examined RIPv2 packets.
+    * Setting up RIPv2:
+        * Enable config mode: `config`
+        * Enter router rip config mode: `router rip`
+        * Specify RIP version: `version 2`
+        * Specify the networks to connect to the router: `network x.x.x.0`
