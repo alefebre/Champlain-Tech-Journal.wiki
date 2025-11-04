@@ -64,3 +64,4 @@
         * Enter router rip config mode: `router rip`
         * Specify RIP version: `version 2`
         * Specify the networks to connect to the router: `network x.x.x.0`
+* **Lab 11-1: VLANs in Packet Tracer pt. 1:** We set up VLANs between switches to simplify connecting subnets and not have to use stupid RIP or static routing. I configured switches to support multiple VLANs and different access and trunk ports. VLANs are awesome.
