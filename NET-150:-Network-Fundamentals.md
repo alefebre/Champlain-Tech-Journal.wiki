@@ -24,6 +24,8 @@
 * Hub: Connects multiple devices to a local area network (LAN) by repeating and broadcasting incoming data to all connected devices.
 * Switch: Connects multiple wired devices, such as computers and servers, to form a local area network (LAN).
 * When doing static routes in routers, the address is the subnet's network address, and the next-hop is THE ROUTER IT'S CONNECTED TO.
+* Configuring VLANs in Packet Tracer:
+    * Creating VLANs: `Switch > Config > VLAN Database > enter number + name` Then assign a VLAN to a port.
 
 
 
