@@ -1,7 +1,8 @@
 *[[<- back | https://github.com/alefebre/Champlain-Tech-Journal/wiki/Landing-Page]]*
 
-### [[My RangeOPs Projects | https://github.com/alefebre/Champlain-Tech-Journal/tree/RangeOps-Projects]]
-**DO NOT DOWNLOAD ANY FILES WITHOUT BEING 100% THEY ARE SAFE**
+
+You can see all of my RangeOps Projects [[here | https://github.com/alefebre/Champlain-Tech-Journal/tree/RangeOps-Projects]].  
+**DO NOT DOWNLOAD ANY FILES WITHOUT BEING 100% THEY ARE SAFE. READ THE README FILE.**
 
 
 # Research notes
