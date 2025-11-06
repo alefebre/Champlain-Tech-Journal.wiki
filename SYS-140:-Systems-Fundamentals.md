@@ -77,3 +77,5 @@ I don’t need a very fast and high-performance setup for gaming; I just need a 
 | Corsair RM850e (2025) 850 W Fully modular ATX Power Supply  | 1  | $114.95         | Plenty of power for the components I have while still being on the cheap end.    |
 | Total Cost      |                       |            $929.77       |                      |   
 
+
+* Lab 9a: made a little information extraction tool. Can be found under the "main" branch or [[here | https://github.com/alefebre/Champlain-Tech-Journal/blob/main/forensics_extractor.bat]]
