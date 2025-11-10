@@ -1,5 +1,21 @@
 *[[<- back | https://github.com/alefebre/Champlain-Tech-Journal/wiki/Landing-Page]]*
 
+
+To add the notes:
+* Digital signatures and certificates (X.509, Certificate Authorities, TLS)
+* File and user permissions in Linux
+* John the Ripper
+* Hashcat
+* OpenStego
+* Nmap
+* Network segmentation
+* Common ports and services (SSH 22, HTTP 80, HTTPS 443, SMB 445, MySQL 3306)
+* Wireshark
+* Phishing indicators
+* Confirmation bias
+
+
+
 ## Notes:
 * 6 Cybersecurity "Concepts"
     * CIA: Confidentiality, Integrity, and Availability triad
