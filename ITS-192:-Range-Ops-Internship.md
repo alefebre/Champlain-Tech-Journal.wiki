@@ -5,6 +5,8 @@ You can see all of my RangeOps Projects [[here | https://github.com/alefebre/Cha
 **DO NOT DOWNLOAD ANY FILES WITHOUT BEING 100% THEY ARE SAFE. READ THE README FILE.**
 
 
+
+
 # Research notes
 * **[[Terms Research]]**
 * **[[Proxmox Reseach]]**
@@ -17,3 +19,6 @@ You can see all of my RangeOps Projects [[here | https://github.com/alefebre/Cha
 * **[[VM Template Creation]]**
 
 ***
+
+* How to access the startup folder with a batch script:
+    * `cd C:\ProgramData\Microsoft\Windows\Start Menu\Programs\Startup`
