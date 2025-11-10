@@ -1,7 +1,7 @@
 *[[<- back | https://github.com/alefebre/Champlain-Tech-Journal/wiki/Landing-Page]]*
 
 
-To add the notes:
+Add to notes:
 * Digital signatures and certificates (X.509, Certificate Authorities, TLS)
 * File and user permissions in Linux
 * John the Ripper
