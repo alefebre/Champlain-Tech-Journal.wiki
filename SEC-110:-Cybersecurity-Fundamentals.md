@@ -1,19 +1,6 @@
 *[[<- back | https://github.com/alefebre/Champlain-Tech-Journal/wiki/Landing-Page]]*
 
 
-Add to notes:
-* Digital signatures and certificates (X.509, Certificate Authorities, TLS)
-* File and user permissions in Linux
-* John the Ripper
-* Hashcat
-* OpenStego
-* Nmap
-* Network segmentation
-* Common ports and services (SSH 22, HTTP 80, HTTPS 443, SMB 445, MySQL 3306)
-* Wireshark
-* Phishing indicators
-* Confirmation bias
-
 
 
 ## Notes:
@@ -205,6 +192,30 @@ Add to notes:
     * Zero Trust Architecture: Already commonplace, by never trusting a user/person without verification and authenticity, more bad actors are stopped than standard users affected.  
     * Securing Remote Workforces: As working from home is now firmly established, VPN technology, endpoint protection, and home network security become a necessity.
     * **SYSTEM SECURITY IS ONLY AS SECURE AS ITS WEAKEST LINK**
+
+* Digital Signatures and Certificates: 
+    * Verify the integrity of software with keys.
+    * X.509 certificates are digital certificates that attach a public key to a specific website/user.
+    * Certificate Authorities are organizations that give out digital certificates.
+    * Transport Layer Security (TLS) uses certificates to keep communication over the internet secure (like HTTPS).
+
+* Network Segmentation:
+    * Divides networks into smaller segments to make it harder for attackers to move laterally across systems.
+
+* Common Ports and Services:
+    * SSH: Port 22, remote access with encrypted communication.
+    * HTTP: Port 90, unencrypted web traffic.
+    * HTTPS: Port 443, secure web traffic (TLS).
+    * SMB: Port 445, file and printer sharing.
+    * MySQL: Port 3306, databases.
+
+* Confirmation Bias:
+    * People tend to favor information that confirms their existing beliefs.
+    * In cybersecurity, people can assume systems are safe because they should be.
+
+
+
+
 
 ***
 
