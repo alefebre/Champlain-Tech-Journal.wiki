@@ -26,7 +26,14 @@
 * When doing static routes in routers, the address is the subnet's network address, and the next-hop is THE ROUTER IT'S CONNECTED TO.
 * Configuring VLANs in Packet Tracer:
     * Creating VLANs: `Switch > Config > VLAN Database > enter number + name` Then assign a VLAN to a port.
+* Devices on the same VLAN need to be on the same subnet. E.g., if a device on VLAN 10 has an IP on the net address 10.10.10.0, another device on VLAN 10 needs to be on the same Net address for them to communicate correctly. Here is a table with correct configuration:
 
+Device Number | VLAN | Net Address
+------ | ------ | ------
+1 | 10 | 10.10.10.0
+2 | 20 | 10.10.20.0
+3 | 10 | 10.10.10.0
+3 | 20 | 10.10.20.0
 
 
 ***
