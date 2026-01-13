@@ -7,7 +7,10 @@ Welcome to Ari LeFebre Champlain College tech journal. This is a compilation of 
 * [[SEC-110: Cybersecurity Fundamentals]]
 * [[SYS-140: Systems Fundamentals]]
 * [[NET-150: Network Fundamentals]]
-* [[ITS-192: Range Ops Internship]]
+* [[ITS-192: ITS Internship I (Range Ops)]]
 
 ### Spring 2026
-* 
+* [[FOR-100: Intro to Cybercrime & DF]]
+* [[NET-215: Network Protocols]]
+* [[SEC-250: Computer & Network Security]]
+* [[ITS-292: ITS Internship II]]
