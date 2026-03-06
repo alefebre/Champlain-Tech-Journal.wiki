@@ -2,3 +2,9 @@
 
 
 [[Binary Section to Hexadecimal table]]
+
+
+Signed Numbers in Binary: 
+    * Use the left-most number in the binary representation as a sign, using 0 as positive and 1 as negative.
+    * 1s and 0s get inverted for negative numbers. Meaning a 1 would mean 0, and a 0 would mean the value of that spot.
+    * After inverting, you add 1 to the result. E.g., 01010 would be 10, while 10110 would be -10.
