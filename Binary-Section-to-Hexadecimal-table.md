@@ -1,4 +1,4 @@
-*[[<- back | https://github.com/alefebre/Champlain-Tech-Journal/wiki/FOR-100%3A-Intro-to-Cybercrime-%26-DF]]*'
+*[[<- back | https://github.com/alefebre/Champlain-Tech-Journal/wiki/FOR-100%3A-Intro-to-Cybercrime-%26-DF]]*
 
 
 Hexa | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7
