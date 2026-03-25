@@ -5,10 +5,10 @@
 
 
 ### 23rd March, 2026
-* Brainstormed Deliverables for "Cyber Range" team. Not sure what I am working on yet.
+* Brainstormed Deliverables for the "Cyber Range" team. Not sure what I am working on yet.
 ***
 
 
 ### 25th March, 2026
-* (Pre-Meeting) Sam told me that I am going to help plan and create a new Threat Simulation team. As of now, I have no guidance on where to take this or any idea of how to do it. I am going to be running around with my head cut off for a few weeks if I don't learn any more about this. The team seems sick and I am excited to work on it, but what am I going to do.
+* (Pre-Meeting) Sam told me that I am going to help plan and create a new Threat Simulation team. As of now, I have no guidance on where to take this or any idea of how to do it. I am going to be running around with my head cut off for a few weeks if I don't learn any more about this. The team seems sick, and I am excited to work on it, but what am I going to do? While I wait for the meeting, I'm going to try to structure how I am going to do this.
 * 
