@@ -11,4 +11,4 @@
 
 ### 25th March, 2026
 * (Pre-Meeting) Sam told me that I am going to help plan and create a new Threat Simulation team. As of now, I have no guidance on where to take this or any idea of how to do it. I am going to be running around with my head cut off for a few weeks if I don't learn any more about this. The team seems sick, and I am excited to work on it, but what am I going to do? While I wait for the meeting, I'm going to try to structure how I am going to do this. I found a [[great article on teambuilding by MIT | https://hr.mit.edu/learning-topics/teams/articles/new-team#:~:text=Building%20a%20new%20team%20involves%20several%20steps:,both%20technical%20expertise%20and%20good%20interpersonal%20skills.]]. I will use it to help me during the coming weeks.
-* 
+* (Post-Meeting) This is a lot less "from scratch" than I thought it was. We are going to be using a lot of the old Cyber Range team's infrastructure to set this up, so I have a LOT less work to do than I originally thought.
