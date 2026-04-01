@@ -30,4 +30,10 @@
 
 ### 1st April, 2026
 * More Monday customization.
-* 
+* The meeting consisted of a LOT of brainstorming work and formatting the brainstorming document. 
+* I did more formatting and brainstorming after the meeting.
+***
+
+
+
+### 
