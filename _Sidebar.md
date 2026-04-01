@@ -1,12 +1,14 @@
 ## [[Landing Page | https://github.com/alefebre/Champlain-Tech-Journal/wiki/Landing-Page]]
-### Fall 2025
-* [[SEC-110: Cybersecurity Fundamentals]]
-* [[SYS-140: Systems Fundamentals]]
-* [[NET-150: Network Fundamentals]]
-* [[ITS-192: Range Ops Internship]]
+
 
 ### Spring 2026
 * [[FOR-100: Intro to Cybercrime & DF]]
 * [[NET-215: Network Protocols]]
 * [[SEC-250: Computer & Network Security]]
 * [[ITS-292: ITS Internship II]]
+
+### Fall 2025
+* [[SEC-110: Cybersecurity Fundamentals]]
+* [[SYS-140: Systems Fundamentals]]
+* [[NET-150: Network Fundamentals]]
+* [[ITS-192: Range Ops Internship]]
