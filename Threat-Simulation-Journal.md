@@ -1,11 +1,18 @@
 *[[<- back | https://github.com/alefebre/Champlain-Tech-Journal/wiki/ITS-292:-ITS-Internship-II]]*
-
-
 ***
 
 
-### 
-* 
+
+
+
+
+###
+*
+***
+
+
+### 2nd April, 2026
+* Brainstorming
 ***
 
 
