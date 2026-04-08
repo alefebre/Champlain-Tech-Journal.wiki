@@ -1,5 +1,5 @@
 # **Ari's Tech Journal**
-Welcome to Ari LeFebre Champlain College tech journal. This is a compilation of journals from my classes, which consist of class notes, helpful tools, and lab journals.
+Welcome to Ari LeFebre Champlain College tech journal. This is a compilation of journals from my classes and internships, including class notes, helpful tools, and lab journals.
 
 
 ##  Course Journals
