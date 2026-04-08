@@ -9,7 +9,7 @@ You can see all of my RangeOps Projects [[here | https://github.com/alefebre/Cha
 
 # Research notes
 * **[[Terms Research]]**
-* **[[Proxmox Reseach]]**
+* **[[Proxmox Research]]**
 * **[[IPv4/Networking fundamentals]]**
 
 ***
