@@ -11,6 +11,7 @@
 
 ### 8th April, 2026
 * Added some links in the resources tab on the Monday board. Just stuff about making malware/practicing with offensive security.
+* Post-Meeting: I need to design SOPs (Standard Operating Procedures) and project templates. Finally, I know what to work on, no more headless chickens.
 * 
 ***
 
