@@ -13,6 +13,7 @@
 
 ### 2nd April, 2026
 * Brainstorming
+* Reached out to Aiden Stewart regarding the resources available to T-Sim, Awaiting Response.
 ***
 
 
