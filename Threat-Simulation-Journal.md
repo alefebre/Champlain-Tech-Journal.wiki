@@ -4,10 +4,14 @@
 
 
 
-
-
 ###
 *
+***
+
+
+### 8th April, 2026
+* Added some links in the resources tab on the Monday board. Just stuff about making malware/practicing with offensive security.
+* 
 ***
 
 
