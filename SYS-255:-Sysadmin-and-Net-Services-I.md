@@ -16,4 +16,5 @@
       * LAN Interface: 
          * Went through the steps and assigned 10.0.5.2 to the interface.
 * VM wks01
-   * 
+   * Assigned the password for the admin account: Champlain26
+   * Assigned the IPv4 properties that the lab told me to assign.
