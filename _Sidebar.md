@@ -1,6 +1,12 @@
 ## [[Landing Page | https://github.com/alefebre/Champlain-Tech-Journal/wiki/Landing-Page]]
 
 
+### Fall 2026
+* [[SYS-255: Sysadmin and Net Services I]]
+* [[SEC-260: Web and Applications Security]]
+* [[FOR-120: Intro to DF Analysis]]
+
+
 ### Spring 2026
 * [[FOR-100: Intro to Cybercrime & DF]]
 * [[NET-215: Network Protocols]]
