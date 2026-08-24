@@ -1,1 +1,19 @@
 *[[<- back | https://github.com/alefebre/Champlain-Tech-Journal/wiki/Landing-Page]]*
+
+
+
+## Lab Entries
+### Lab 01
+* VM fw01
+   * Setting up and assigning interfaces:
+      * Assigned WAN and LAN to network interfaces. Assigned WAN to net0 and LAN to net1.
+      * Turned on VM
+      * In the console, selected option _1) Assign Interfaces_.
+      * Assigned WAN to vtnet0 and LAN to vtnet1, which lines up with the Network interfaces.
+   * Setting interface IP address.
+      * WAN Interface:
+         * Went through the steps and assigned 10.0.17.101 (My personal WAN) to the interface.
+      * LAN Interface: 
+         * Went through the steps and assigned 10.0.5.2 to the interface.
+* VM wks01
+   * 
