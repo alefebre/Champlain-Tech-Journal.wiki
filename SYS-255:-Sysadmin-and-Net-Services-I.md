@@ -18,3 +18,6 @@
 * VM wks01
    * Assigned the password for the admin account: Champlain26
    * Assigned the IPv4 properties that the lab told me to assign.
+* fw01 GUI configuration
+   * I changed the defaults to what the lab instructions told me to and set any password to Champlain26.
+   * I was unable to ping google.com for deliverable 2.
