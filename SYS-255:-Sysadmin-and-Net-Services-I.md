@@ -20,5 +20,6 @@
    * Assigned the IPv4 properties that the lab told me to assign.
 * fw01 GUI configuration
    * I changed the defaults to what the lab instructions told me to and set any password to Champlain26.
+* Deliverables
    * I was unable to ping google.com for deliverable 2.
-   * A few days later I tried again, expecting it to fail again, and it worked for some reason?? I don't even know leave me be.
+      * A few days later, I tried again, expecting it to fail again, and it worked for some reason?? I don't even know leave me be.
