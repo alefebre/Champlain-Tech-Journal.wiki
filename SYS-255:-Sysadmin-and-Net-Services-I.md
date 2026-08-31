@@ -1,7 +1,9 @@
 *[[<- back | https://github.com/alefebre/Champlain-Tech-Journal/wiki/Landing-Page]]*
 
 
-## DNS Record Types
+## Notes
+
+### DNS Record Types
 * A - Address record used to resolve a name to an IPv4 address.
 * CNAME - Canonical Name record used to alias one name to another.
 * AAAA - Address record used to resolve a name to an IPv6 address.
@@ -9,6 +11,7 @@
 * MX - Mail exchange used to identify the email servers for a domain.
 * SRV - Service locator used to locate services such as SIP servers, Conference servers or other services.
 
+***
 
 ## Lab Entries
 ### Lab 01
