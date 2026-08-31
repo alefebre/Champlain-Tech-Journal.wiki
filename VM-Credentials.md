@@ -1,4 +1,4 @@
-*[[<- back | https://github.com/alefebre/Champlain-Tech-Journal/wiki/Landing-Page]]*
+*[[<- back | https://github.com/alefebre/Champlain-Tech-Journal/wiki/SEC-260%3A-Web-and-Applications-Security]]*
 
 #### Rocky VM:
 * champuser / Ch@mpl@1n!26
