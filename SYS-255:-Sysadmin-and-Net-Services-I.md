@@ -3,6 +3,8 @@
 
 ## Notes
 
+* There can be more than one administrator account on a system: be careful. E.g, could have a system admin and a local admin or something, and you could mess stuff up.
+
 ### DNS Record Types
 * A - Address record used to resolve a name to an IPv4 address.
 * CNAME - Canonical Name record used to alias one name to another.
