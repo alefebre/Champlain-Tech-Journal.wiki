@@ -2,6 +2,7 @@
 
 #### ad01-ari.lefebre
 * Champu5er
+   * AD DS DRSM Password: Champlain26
 
 
 #### wks01-ari.lefebre
