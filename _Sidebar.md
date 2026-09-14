@@ -10,7 +10,6 @@
 ### Spring 2026
 * [[FOR-100: Intro to Cybercrime & DF]]
 * [[NET-215: Network Protocols]]
-* [[SEC-250: Computer & Network Security]]
 * [[ITS-292: ITS Internship II]]
 
 ### Fall 2025
