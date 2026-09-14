@@ -17,6 +17,13 @@
 ***
 
 ## Lab Entries
+### Lab 02
+* VM ad01
+   * Assigned a password to the admin account.
+   * Assigned IPv4 Properties to connect to the LAN.
+   * Installed AD DS.
+   * 
+
 ### Lab 01
 * VM fw01
    * Setting up and assigning interfaces:
