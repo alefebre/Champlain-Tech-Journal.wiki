@@ -8,6 +8,3 @@
 * Ari account: Ari / Ari
 
 
-
-#### ad01-ari.lefebre
-* Champuse5
