@@ -24,7 +24,12 @@
    * Installed AD DS.
       * Promoted the server to be the domain controller.
       * Created the forest ari.local and assigned a DSRM password.
-      * 
+      * Made a forward and reverse lookup zone. Created PTR records.
+      * Made 2 domain users, one admin and one non-privileged account. These can be logged into on any workstation on the domain.
+* VM wks01
+   * Changed the VM's DNS server address to ad01's DNS address (so that wks01 can join the domain).
+   * Changed the VM's system properties so that it was a member of the "Ari" domain. I like things being in my domain. Makes me feel like a king. Or maybe even an emperor. Emperor Ari sounds cool.
+
 
 ### Lab 01
 * VM fw01
