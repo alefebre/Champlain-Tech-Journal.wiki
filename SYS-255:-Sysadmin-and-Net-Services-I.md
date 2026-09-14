@@ -22,7 +22,9 @@
    * Assigned a password to the admin account.
    * Assigned IPv4 Properties to connect to the LAN.
    * Installed AD DS.
-   * 
+      * Promoted the server to be the domain controller.
+      * Created the forest ari.local and assigned a DSRM password.
+      * 
 
 ### Lab 01
 * VM fw01
