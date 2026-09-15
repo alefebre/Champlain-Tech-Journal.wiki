@@ -1,3 +1,5 @@
+*[[Landing Page | https://github.com/alefebre/Champlain-Tech-Journal/wiki/Landing-Page]]*
+
 ## Windows 10
 | Command | Description |
 |--------|--------|
