@@ -1,6 +1,7 @@
 *[[<- back | https://github.com/alefebre/Champlain-Tech-Journal/wiki/Landing-Page]]*
 
-[[SYS-255 VM Credentials]]
+* [[SYS-255 VM Credentials]]
+* [[Command Toolkit]]
 
 ## Notes
 
@@ -17,6 +18,16 @@
 ***
 
 ## Lab Entries
+### Lab 03
+* VM dhcp01
+   * Configured dhcp01 to be on the network using nmtui.
+      * Assigned IP, gateway, DNS, and search domain.
+   * Assigned hostname and created named user "ari," and added ari to wheel group.
+* VM ad01
+   * Added A and PTR records for dhcp01 to the DNS configuration.
+   * Remotely accessed dhcp01 using SSH.
+
+
 ### Lab 02
 * VM ad01
    * Assigned a password to the admin account.
