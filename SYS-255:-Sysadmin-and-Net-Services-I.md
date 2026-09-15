@@ -1,7 +1,7 @@
 *[[<- back | https://github.com/alefebre/Champlain-Tech-Journal/wiki/Landing-Page]]*
+*[[CLI Command Toolkit]]*
 
 * [[SYS-255 VM Credentials]]
-* [[CLI Command Toolkit]]
 
 ## Notes
 
