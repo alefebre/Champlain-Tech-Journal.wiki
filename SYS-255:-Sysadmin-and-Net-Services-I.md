@@ -26,8 +26,8 @@
       * Made a backup and changed /etc/dhcp/dhcpd.conf to include network information.
       * Started and enabled DHCPD
       * Added DHCP to the firewall.
-      * 
-
+* VM wks01
+   * Reconfigured network settings to use dynamic instead of static addresses.
 
 
 ### Lab 03
