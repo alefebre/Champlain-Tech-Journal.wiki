@@ -14,20 +14,27 @@
 * AAAA - Address record used to resolve a name to an IPv6 address.
 * PTR - Pointer Record used to resolve an IPv4 address to a name.
 * MX - Mail exchange used to identify the email servers for a domain.
-* SRV - Service locator used to locate services such as SIP servers, Conference servers or other services.
+* SRV - Service locator used to locate services such as SIP servers, Conference servers, or other services.
 
 ***
 
 ## Lab Entries
 ### Lab 04
-* 
+* VM ad01
+   * Set up SSH on VM dhcp01
+      * Installed DHCP Services.
+      * Made a backup and changed /etc/dhcp/dhcpd.conf to include network information.
+      * Started and enabled DHCPD
+      * Added DHCP to the firewall.
+      * 
+
 
 
 ### Lab 03
 * VM dhcp01
    * Configured dhcp01 to be on the network using nmtui.
       * Assigned IP, gateway, DNS, and search domain.
-   * Assigned hostname and created named user "ari," and added ari to wheel group.
+   * Assigned hostname and created named user "ari," and added ari to the wheel group.
 * VM ad01
    * Added A and PTR records for dhcp01 to the DNS configuration.
    * Remotely accessed dhcp01 using SSH.
