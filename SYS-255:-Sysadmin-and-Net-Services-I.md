@@ -19,6 +19,10 @@
 ***
 
 ## Lab Entries
+### Lab 04
+* 
+
+
 ### Lab 03
 * VM dhcp01
    * Configured dhcp01 to be on the network using nmtui.
