@@ -2,8 +2,6 @@
 
 *[[CLI Command Toolkit]]*
 
-* [[SYS-255 VM Credentials]]
-
 ## Notes
 
 * There can be more than one administrator account on a system: be careful. E.g, could have a system admin and a local admin or something, and you could mess stuff up.
