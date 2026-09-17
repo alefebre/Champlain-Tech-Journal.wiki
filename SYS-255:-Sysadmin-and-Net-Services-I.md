@@ -26,6 +26,7 @@
       * Made a backup and changed /etc/dhcp/dhcpd.conf to include network information.
       * Started and enabled DHCPD
       * Added DHCP to the firewall.
+      * Configured the DHCP lease time to default to 1 hour and max at 4 hours.
 * VM wks01
    * Reconfigured network settings to use dynamic instead of static addresses.
 
