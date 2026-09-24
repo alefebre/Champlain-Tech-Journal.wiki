@@ -31,6 +31,7 @@
       * Nuked the recycle bin. I prefer composting anyway.
    * Created another GPO in the Computers OU for disabling last user name display.
 * Lab 05 Domain Diagram:
+
 ![Domain Diagram Image](https://github.com/alefebre/Champlain-Tech-Journal/blob/main/SYS-255%20Lab05%20Diagram.png)
 
 ### Lab 04
