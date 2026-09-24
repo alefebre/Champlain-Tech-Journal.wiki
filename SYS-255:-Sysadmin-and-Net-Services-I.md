@@ -30,6 +30,8 @@
          * Added domain computers to the security filtering, ensuring they aren't altered by group policy.
       * Nuked the recycle bin. I prefer composting anyway.
    * Created another GPO in the Computers OU for disabling last user name display.
+* Lab 05 Domain Diagram:
+![Domain Diagram Image]([SYS-255 Lab05 Diagram.png](https://github.com/alefebre/Champlain-Tech-Journal/blob/main/SYS-255%20Lab05%20Diagram.png))
 
 
 ### Lab 04
