@@ -20,6 +20,16 @@
 ### Lab 05
 * VM ad01
    * Creating an organizational unit (OU) structure.
+      * Made an OU for the entire domain and child OUs for the domain's accounts, computers, and groups.
+         * Created users named "Alice," "Bob," and "Charlie."
+         * Added WKS01 to the computers OU.
+         * Created a global security group for users Alice and Bob.
+   * Creating a group policy object (GPO).
+      * Defined who the policy applies to:
+         * Added the global security group to the security filtering.
+         * Added domain computers to the security filtering, ensuring they aren't altered by group policy.
+      * Nuked the recycle bin. I prefer composting anyway.
+   * Created another GPO in the Computers OU for disabling last user name display.
 
 
 ### Lab 04
