@@ -17,6 +17,11 @@
 ***
 
 ## Lab Entries
+### Lab 05
+* VM ad01
+   * Creating an organizational unit (OU) structure.
+
+
 ### Lab 04
 * VM ad01
    * Set up SSH on VM dhcp01
