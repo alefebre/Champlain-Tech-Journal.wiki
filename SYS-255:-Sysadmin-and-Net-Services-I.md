@@ -18,6 +18,7 @@
 * MAKE SURE YOU HAVE AN ADMIN USER.
 * Edit the SSH Root login config with `vi /etc/ssh/sshd_config.d/01-permitrootlogin.conf`
    * Change `PermitRootLogin yes` to `PermitRootLogin no`
+   * Write-quit the changes.
 * Restart SSH with `systemctl restart sshd`
 * Should be done; check with `sshd -T | grep -i permitrootlogin`
    * Should return `PermitRootLogin no`
