@@ -27,6 +27,15 @@
 ***
 
 ## Lab Entries
+### Lab Server Core & Remote Administrator Tools
+* Creating a S: drive to the \\fs01-ari\sales share for the users in the Sales-Users group.
+   * Create a GPO for the Sales-Users group.
+   * Edit GPO:
+      * Navigate to User Config > Preferences > Windows Settings > Drive Maps.
+      * New Mapped Drive
+         * Fill in the information and make sure the location is correct (Mine was misspelled, and it caused 45 minutes of headaches).
+
+
 ### Lab 05
 * VM ad01
    * Creating an organizational unit (OU) structure.
